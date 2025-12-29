@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | NexusTrade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50">
+    <!-- Navbar (Same as Home) -->
+    <nav class="bg-white border-b h-16 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 w-full flex justify-between">
+            <span class="text-2xl font-bold text-blue-600">NEXUS<span class="text-slate-800">TRADE</span></span>
+            <div class="space-x-6">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="markets.html" class="hover:text-blue-600">Markets</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-16">
+        <!-- Contact Info -->
+        <div>
+            <h1 class="text-4xl font-bold mb-6">Get in Touch</h1>
+            <p class="text-slate-600 mb-8">Have questions about our platform or trading accounts? Our 24/7 support team is here to help.</p>
+            
+            <div class="space-y-6">
+                <div class="flex items-start">
+                    <div class="bg-blue-100 text-blue-600 p-3 rounded-lg mr-4 font-bold">@</div>
+                    <div>
+                        <h4 class="font-bold">Email Support</h4>
+                        <p class="text-slate-500">support@nexustrade.com</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 text-blue-600 p-3 rounded-lg mr-4 font-bold">#</div>
+                    <div>
+                        <h4 class="font-bold">Global Office</h4>
+                        <p class="text-slate-500">123 Financial District, London, UK</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100">
+            <form id="contactForm" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Full Name</label>
+                    <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Email Address</label>
+                    <input type="email" id="email" required class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Subject</label>
+                    <select class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none">
+                        <option>Account Opening</option>
+                        <option>Technical Issue</option>
+                        <option>Deposits/Withdrawals</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Message</label>
+                    <textarea rows="4" id="message" required class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition">Send Message</button>
+            </form>
+            <div id="successMsg" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-lg text-center">
+                Message sent successfully! We'll contact you soon.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>

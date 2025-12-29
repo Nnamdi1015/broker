@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markets | NexusTrade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-50">
+    <!-- Navbar (Same as Home) -->
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-600">NEXUS<span class="text-slate-800">TRADE</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="index.html" class="hover:text-blue-600">Home</a>
+                    <a href="markets.html" class="text-blue-600">Markets</a>
+                    <a href="contact.html" class="hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="contact.html" class="bg-blue-600 text-white px-5 py-2 rounded-lg">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        <h1 class="text-3xl font-bold mb-2">Market Overview</h1>
+        <p class="text-slate-600 mb-8">Live prices for top performing assets.</p>
+
+        <!-- Market Tabs -->
+        <div class="flex space-x-4 mb-6 border-b overflow-x-auto">
+            <button class="px-4 py-2 font-semibold border-b-2 border-blue-600 text-blue-600">Crypto</button>
+            <button class="px-4 py-2 font-semibold text-slate-500 hover:text-blue-600">Forex</button>
+            <button class="px-4 py-2 font-semibold text-slate-500 hover:text-blue-600">Stocks</button>
+        </div>
+
+        <!-- Asset Table -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+            <table class="w-full text-left">
+                <thead class="bg-slate-100 border-b">
+                    <tr>
+                        <th class="px-6 py-4 font-semibold text-slate-700">Symbol</th>
+                        <th class="px-6 py-4 font-semibold text-slate-700">Price</th>
+                        <th class="px-6 py-4 font-semibold text-slate-700">24h Change</th>
+                        <th class="px-6 py-4 font-semibold text-slate-700 text-right">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr>
+                        <td class="px-6 py-4 flex items-center">
+                            <div class="w-8 h-8 bg-orange-100 text-orange-600 rounded-full flex items-center justify-center mr-3"><i class="fab fa-bitcoin"></i></div>
+                            <div><span class="font-bold">BTC</span> <span class="text-slate-400 text-sm">Bitcoin</span></div>
+                        </td>
+                        <td class="px-6 py-4 font-mono">$43,250.00</td>
+                        <td class="px-6 py-4 text-green-600 font-medium">+2.45%</td>
+                        <td class="px-6 py-4 text-right"><button class="bg-blue-100 text-blue-600 px-4 py-1 rounded hover:bg-blue-600 hover:text-white transition">Trade</button></td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 flex items-center">
+                            <div class="w-8 h-8 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mr-3"><i class="fab fa-ethereum"></i></div>
+                            <div><span class="font-bold">ETH</span> <span class="text-slate-400 text-sm">Ethereum</span></div>
+                        </td>
+                        <td class="px-6 py-4 font-mono">$2,310.45</td>
+                        <td class="px-6 py-4 text-red-600 font-medium">-0.82%</td>
+                        <td class="px-6 py-4 text-right"><button class="bg-blue-100 text-blue-600 px-4 py-1 rounded hover:bg-blue-600 hover:text-white transition">Trade</button></td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 flex items-center">
+                            <div class="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center mr-3"><i class="fas fa-dollar-sign"></i></div>
+                            <div><span class="font-bold">EUR/USD</span> <span class="text-slate-400 text-sm">Euro / US Dollar</span></div>
+                        </td>
+                        <td class="px-6 py-4 font-mono">1.0892</td>
+                        <td class="px-6 py-4 text-green-600 font-medium">+0.12%</td>
+                        <td class="px-6 py-4 text-right"><button class="bg-blue-100 text-blue-600 px-4 py-1 rounded hover:bg-blue-600 hover:text-white transition">Trade</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
